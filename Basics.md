@@ -50,6 +50,7 @@ Blocks is awesome!
 ```
 
 ## Overriding Default Arguments
+
 Blocks can be provided default arguments in their definition, and any defaults can be overwritten when those blocks are used:
 
 ```
@@ -71,6 +72,7 @@ Blocks is awesome!
 ```
 
 ## Replacing a Block Definition
+
 If "blocks.define" is called on a block that already exists, the original definition will still be used. In order to replace an existing definition, we need to call "blocks.replace":
 
 ```
@@ -102,13 +104,17 @@ Blocks is awesome!
 ```
 
 ## Providing a Default Implementation for a block
+
 It is possible to define what a block should render when "blocks.use" is called and no existing block definition can be found for the specified block name. See [[Providing a Default Implementation of a Block]] for details.
 
 ## Specifying Your Blocks Inline
+
 Every example on this page has involved defining blocks inline (i.e. using the "blocks.define" method call).
 
 ## Specifying Your Blocks as Controller-level Partials
+
 It is possible to define all of the code that is supposed to be rendered when "blocks.use" is called on a controller-by-controller basis. Instead of the syntax of using "blocks.define", all of the code to be rendered would be encapsulated in a partial within the controller's view directory. See [[Specifying Your Blocks as Controller-level Partials]] for details.
 
 ## Specifying Your Blocks as Global Partials
+
 It is also possible to define all of the code globally that is supposed to be rendered when "blocks.use" is called. As with controller-level Partials, all of the code to be rendered would be encapsulated in a partial within the global blocks view directory (views/blocks by default). See [[Specifying Your Blocks as Global Partials]] for details.
