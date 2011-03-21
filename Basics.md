@@ -49,7 +49,6 @@ Hello User.
 Blocks is awesome!
 ```
 
-***
 ## Overriding Default Arguments
 Blocks can be provided default arguments in their definition, and any defaults can be overwritten when those blocks are used:
 
@@ -71,7 +70,6 @@ Hello Tim Taylor.
 Blocks is awesome!
 ```
 
-***
 ## Replacing a Block Definition
 If "blocks.define" is called on a block that already exists, the original definition will still be used. In order to replace an existing definition, we need to call "blocks.replace":
 
