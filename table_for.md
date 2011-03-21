@@ -54,19 +54,15 @@ So what will the final result be? Here's a sample output:
             <a href="/admin/assignments/1/edit">Edit</a>
           </td>    
           <td style="color:green">Completed</td>    
-          <td style="color:green">laure</td>    
-          <td style="color:green">0</td>
+          <td style="color:green">ahunter</td>    
+          <td style="color:green">4</td>
         </tr>
         <tr class="even">
           <td style="color:blue">
             <a href="/admin/assignments/13/edit">Edit</a>
           </td>    
-          <td style="color:green">
-            Completed
-          </td>    
-          <td style="color:green">
-            laure
-          </td>    
+          <td style="color:green">Published</td>    
+          <td style="color:green">timmy</td>    
           <td style="color:green">0</td>
         </tr>
       </tbody>
