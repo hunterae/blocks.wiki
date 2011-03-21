@@ -1,4 +1,4 @@
-Note: the following text shows how to change the default rendering behavior for a single instance of table_for. To globally change the rendering behavior for all of your table_for uses, see [[Defining-your-own-reusage-table_for-implementation]].
+Note: the following text shows how to change the default rendering behavior for a single instance of table_for. To globally change the rendering behavior for all of your table_for uses, see [[Defining your own reusable table_for implementation]].
 
 Let's say you really don't like the way that table_for is generating its HTML. Because table_for is built using blocks, every aspect of the table may be customized. You may find it useful to familiarize yourself with the different blocks components that make up table_for by examining the view template for table_for (https://github.com/hunterae/blocks/blob/master/app/views/blocks/_table.html.erb). 
 
