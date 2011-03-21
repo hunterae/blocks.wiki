@@ -43,3 +43,13 @@ Then you can create a file _standard_table.html.erb in your views/blocks directo
 ```
 
 In this example, we are utilizing the before and after hooks, such that before and after all of the data rows are rendered, we output another row that consists of the pagination links for that table (assuming we are using the will_paginate gem). In addition, notice that the standard_table helper method we added to application_helper.rb provides a default value for the "table_html" parameter.
+
+Now we can utilize this new helper method just as we would table_for:
+
+```
+  <%= standard_table @payment_methods do |table| %>
+    <%= table.column :name_on_card do |payment_method| %>
+      <%= "#{payment_method.first_name} #{payment_method.last_name}" %>
+    <% end %>
+  <% end %>
+```
