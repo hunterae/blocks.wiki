@@ -1,5 +1,6 @@
 Utilizing blocks, we can rethink the way we define our templates. As an example, consider the following layout:
 
+```
 <!DOCTYPE html>
 <html>
   <head>
@@ -33,6 +34,7 @@ Utilizing blocks, we can rethink the way we define our templates. As an example,
     <%= blocks.use :footer %>  
   </body>
 </html>
+```
 
 What's going on here? Well, we're utilizing many different blocks that are defined either as inline blocks inside a particular view that is rendered, as a partial that's defined inside the current controller's view directory, or as a partial that's defined inside the blocks global view directory (/views/blocks by default). 
 
