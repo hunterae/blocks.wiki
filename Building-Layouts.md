@@ -44,7 +44,7 @@ The second usage of blocks in this layout is a reference to use the block :inclu
 
 Suppose we have a file "views/blocks/_includes.html.erb" defined as follows:
 
-```views/blocks/_includes.html.erb
+```
 <%= blocks.use :stylesheets %>
 <%= blocks.use :javascripts %>
 
@@ -53,7 +53,7 @@ Suppose we have a file "views/blocks/_includes.html.erb" defined as follows:
 
 and "views/blocks/_stylesheets.html.erb":
 
-```views/blocks/_stylesheets.html.erb
+```
 <%= stylesheet_link_tag 'reset',
                         'custom-theme/jquery-ui-1.8.7.custom',
                         'colorbox',
@@ -65,7 +65,7 @@ and "views/blocks/_stylesheets.html.erb":
 
 and finally "views/blocks/_javascripts.html.erb"
 
-```views/blocks/_javascripts.html.erb
+```
 <%= javascript_include_tag 'jquery-1.4.2.min',  
                            'jquery-ui-1.8.7.custom.min',
                            'jquery.validate.min',
@@ -73,4 +73,14 @@ and finally "views/blocks/_javascripts.html.erb"
                            'jquery.colorbox-min',
                            'rails',
                            'application' %>
+```
+
+By building our site like this, we now have major control over what and how things are rendered to the user. If, for example, we are rendering the view stories/show (controller :stories, action :show), we can override the block definition for the block :includes, :javascripts, or :stylesheets either directly inline inside "views/stories/show.html.erb" using "blocks.define", or we could provide a new implementation of any of those blocks by creating a file "views/stories/_includes.html.erb", "views/stories/_javascripts.html.erb", and / or "views/stories/_javascripts.html.erb". 
+
+Furthermore, because we are using Blocks, we now have hooks to render any code before or after any block that is defined. We could, for example, include a javascript file directly after the other javascript includes. In "views/stories/show.html.erb", we could have the following code:
+
+```
+<%= blocks.after :javascripts do %>
+  <%= javascript_include_tag 'after' %>
+<% end %>
 ```
