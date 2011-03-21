@@ -15,15 +15,11 @@ This is the code that starts the rendering process for the table. It calls "tabl
 
 ```
 <%= table.define :thead do %>
-  <thead>
-    <%= table.use :header_row %>
-  </thead>
+  <%= table.use :header_row %>
 <% end %>
 
 <%= table.define :tbody do %>
-  <tbody>
-    <%= table.use :rows %>
-  </tbody>
+  <%= table.use :rows %>
 <% end %>
 ```
 
