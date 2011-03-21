@@ -102,8 +102,8 @@ Let's say we want another javascript file to be included before all the other js
 ```
 
 Using the same approach, we can handle all of our other block definitions in our layout:
-* :meta_nav
-* :u_nav
-* :sub_nav
-* :sidebar
-* :footer
+*:meta_nav
+*:u_nav
+*:sub_nav
+*:sidebar
+*:footer
