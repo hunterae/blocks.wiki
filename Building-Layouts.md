@@ -84,3 +84,18 @@ Furthermore, because we are using Blocks, we now have hooks to render any code b
   <%= javascript_include_tag 'after' %>
 <% end %>
 ```
+
+Let's say we want another javascript file to be included before all the other js files, and one stylesheet before all the stylesheet includes, and another after the stylesheet includes. No problem:
+
+```
+<%= blocks.before :javascripts do %>
+  <%= javascript_include_tag 'before' %>
+<% end %>
+
+<%= blocks.before :stylesheets do %>
+  <%= stylesheet_link_tag 'before' %>
+<% end %>
+
+<%= blocks.after :stylesheets do %>
+  <%= stylesheet_link_tag 'after' %>
+<% end %>
