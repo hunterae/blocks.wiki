@@ -2,4 +2,4 @@ Welcome to the blocks wiki!
 
 * [[table_for]] the overview
 * [[Overriding the defaults in table_for]]
-* [[Defining your own reusage table_for implementation]]
+* [[Defining-your-own-reusage-table_for-implementation]]
