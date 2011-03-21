@@ -99,3 +99,4 @@ Let's say we want another javascript file to be included before all the other js
 <%= blocks.after :stylesheets do %>
   <%= stylesheet_link_tag 'after' %>
 <% end %>
+```
