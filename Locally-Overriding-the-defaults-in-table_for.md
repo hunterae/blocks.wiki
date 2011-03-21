@@ -44,3 +44,26 @@ Here we see that the definitions for :thead and :tbody are nothing more than wra
 ```
 
 Here, we are overriding the default definition of :table that was defined within _table.html.erb and providing a new one that bypasses the usage of :thead and :tbody.
+
+***
+
+Alternatively, we could have solved this problem by overriding our definitions of the :thead and :tbody blocks as follows:
+
+```
+<%= table_for @assignments do |table| %>
+  <%= table.define :thead do %>
+    <thead>
+      <%= table.use :header_row %>
+    </thead>
+  <% end %>
+
+  <%= table.define :tbody do %>
+    <tbody>
+      <%= table.use :rows %>
+    </tbody>
+  <% end %>
+
+  <%= table.column :edit %>
+  ...
+<% end %>
+```
