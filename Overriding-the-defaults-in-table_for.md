@@ -24,3 +24,21 @@ This is the code that starts the rendering process for the table. It calls "tabl
   </tbody>
 <% end %>
 ```
+
+Here we see that the definitions for :thead and :tbody are nothing more than wrappers for the blocks :header_row and :rows, with the "thead" and "tbody" elements around them. Then it becomes a simple matter of changing the definition of the :table block to use the :header_row and :rows blocks instead of the :thead and :tbody blocks. Our new usage for table_for would then look something like this:
+
+```
+<%= table_for @assignments do |table| %>
+  <%= table.define :table do |options| %>
+    <%= content_tag :table, options[:table_html] do %>
+      <%= table.use :header_row %>
+      <%= table.use :rows %>
+    <% end %>
+  <% end %>
+
+  <%= table.column :edit %>
+  ...
+<% end %>
+```
+
+Here, we are overriding the default definition of :table that was defined within _table.html.erb and providing a new one that bypasses the usage of :thead and :tbody.
