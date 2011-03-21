@@ -28,7 +28,6 @@ This is the definition for some block.
 Blocks is awesome!
 ```
 
-***
 ## Passing in Parameters to Blocks
 Passing parameters into defined blocks is simple - they are simply passed in as a hash:
 
