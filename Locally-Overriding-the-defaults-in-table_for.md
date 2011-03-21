@@ -14,13 +14,17 @@ For example, say you don't like the fact that the rendered table uses "thead" an
 This is the code that starts the rendering process for the table. It calls "table.use :table" and provides a default implementation of :table (the parameter to the blocks.use :table call). The default implementation for :table creates the table element using the content_tag helper method, and then utilizes two blocks, :thead and :tbody, which are defined elsewhere in the _table.html.erb file. Tracking down the two blocks definitions :thead and :tbody, we see the following source code:
 
 ```
-<%= table.define :thead do %>
-  <%= table.use :header_row %>
-<% end %>
+  <%= table.define :thead do %>
+    <thead>
+      <%= table.use :header_row %>
+    </thead>
+  <% end %>
 
-<%= table.define :tbody do %>
-  <%= table.use :rows %>
-<% end %>
+  <%= table.define :tbody do %>
+    <tbody>
+      <%= table.use :rows %>
+    </tbody>
+  <% end %>
 ```
 
 Here we see that the definitions for :thead and :tbody are nothing more than wrappers for the blocks :header_row and :rows, with the "thead" and "tbody" elements around them. Then it becomes a simple matter of changing the definition of the :table block to use the :header_row and :rows blocks instead of the :thead and :tbody blocks. Our new usage for table_for would then look something like this:
@@ -48,15 +52,11 @@ Alternatively, we could have solved this problem by overriding our definitions o
 ```
 <%= table_for @assignments do |table| %>
   <%= table.define :thead do %>
-    <thead>
-      <%= table.use :header_row %>
-    </thead>
+    <%= table.use :header_row %>
   <% end %>
 
   <%= table.define :tbody do %>
-    <tbody>
-      <%= table.use :rows %>
-    </tbody>
+    <%= table.use :rows %>
   <% end %>
 
   <%= table.column :edit %>
