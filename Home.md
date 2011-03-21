@@ -1,5 +1,5 @@
 Welcome to the blocks wiki!
 
 * [[table_for]] the overview
-* [[Overriding the defaults in table_for]]
+* [[Locally Overriding the defaults in table_for]]
 * [[Defining your own reusable table_for implementation]]
