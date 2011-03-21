@@ -1,6 +1,6 @@
 Sometimes it makes sense to create your own table implementation that utilizes table_for at it's core but helps you avoid repeating yourself for every table_for usage. The easiest way to do this would be to add a new method to application_helper.rb:
 
-```application_helper.rb
+```
   def standard_table(records, options = {}, &block)
     internal_options = options.clone
     internal_options[:block] = block
@@ -18,7 +18,7 @@ Sometimes it makes sense to create your own table implementation that utilizes t
 
 Then you can create a file _standard_table.html.erb in your views/blocks directory (the default directory for block definitions partials):
 
-```_standard_table.html.erb
+```
 <%= table.before :rows do %>
   <% if internal_options[:records].total_pages > 1 %>
     <tr>
