@@ -37,4 +37,4 @@ Now when we render the show page for a particular assignment, we'll see:
 <h3>A different greeting</h3>
 ```
 
-This, in itself, isn't any more powerful to running "<%= render :partial => "assignment/assignment_detail", :locals => {:assignment => @assignment, :greeting => "Some greeting!"} %>". The real power comes in the fact that global-level blocks, controller-level blocks, and inline-blocks are all used the same way, using "blocks.use". What this means is "blocks.use" has three different sources that may provide the block definition it's looking for. That is what makes it powerful. 
+This, in itself, isn't any more powerful to running "<%= render :partial => "assignment/assignment_detail", :locals => {:assignment => @assignment, :greeting => "Some greeting!"} %>". The real power comes in the fact that global-level blocks, controller-level blocks, and inline-blocks are all used the same way, using "blocks.use". What this means is "blocks.use" has three different sources that may provide the block definition it's looking for. That is what makes it powerful. (See [[How Inline Blocks, Controller Level Blocks, and Global Blocks Work Together]] for details).
